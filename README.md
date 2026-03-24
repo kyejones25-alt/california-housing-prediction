@@ -18,13 +18,16 @@ Built a **Gradient Boosting regression model** to predict California housing pri
 - **Median income** was by far the most influential predictor of housing prices
 - Location features (latitude, longitude) and housing characteristics (rooms, age) also contributed significantly
 - Model explains 82% of price variance, suitable for real estate valuation and lending risk assessment
+- Deployment considerations include quarterly retraining and fairness monitoring for geographic bias
 
 ## Files
-- `California_Housing_Prediction.ipynb` — Jupyter Notebook with full analysis
-- `California_Housing_Prediction.html` — Rendered HTML report
-- `data/` — Dataset (fetched via sklearn.datasets)
+| File | Description |
+|------|-------------|
+| `California_Housing_Prediction.ipynb` | Jupyter Notebook with full analysis (GitHub renders this natively) |
+| `California_Housing_Prediction.html` | Rendered HTML report |
+
+*Note: Dataset is fetched via `sklearn.datasets.fetch_california_housing()` — no separate data file needed.*
 
 ## Author
 **Kye Jones** — MS in IT Management (Data Analytics), Central Washington University
-Completed as part of IT 684: Approaches to Data Mining for IT Managers
-
+Completed as part of IT 684: Approaches to Data Mining for IT Managers (2025)
